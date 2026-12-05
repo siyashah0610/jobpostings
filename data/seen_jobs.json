@@ -835,13 +835,6 @@
     "title": "Staff+ Software Engineer, Capacity Engineering",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5310731008"
   },
-  "anthropic-5316565008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-12-03",
-    "title": "Offensive Hardware Security Engineer, Platform Security",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5316565008"
-  },
   "anthropic-5316593008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -874,13 +867,6 @@
     "first_seen": "2026-09-04",
     "title": "Senior Manager, Infrastructure Lease Accounting",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5357951008"
-  },
-  "anthropic-5357961008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-08-26",
-    "title": "Manager, Infrastructure Capex Accounting",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5357961008"
   },
   "anthropic-5358090008": {
     "apply_status": "need_to_apply",
@@ -1650,13 +1636,6 @@
     "title": "Marketing Analytics Lead, Enterprise Marketing",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434145008"
   },
-  "anthropic-5434369008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-10-07",
-    "title": "Product Manager, Enterprise Privacy",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434369008"
-  },
   "anthropic-5434559008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -1810,13 +1789,6 @@
     "first_seen": "2026-12-03",
     "title": "Finance & Strategy Compute, Infrastructure",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443875008"
-  },
-  "anthropic-5443897008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-12-01",
-    "title": "Onboarding Operations Coordinator",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008"
   },
   "anthropic-5444002008": {
     "apply_status": "need_to_apply",
@@ -2833,6 +2805,13 @@
     "title": "Strategic Account Executive, Media & Entertainment",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498552008"
   },
+  "anthropic-5498570008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-05",
+    "title": "Strategic Account Executive, Gaming",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498570008"
+  },
   "anthropic-5498624008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -2875,6 +2854,20 @@
     "title": "Policy Communications Manager, DC",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499471008"
   },
+  "anthropic-5499848008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-05",
+    "title": "Commercial Counsel, Procurement",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499848008"
+  },
+  "anthropic-5499871008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-05",
+    "title": "Product Policy Manager, Technical Policy",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008"
+  },
   "anthropic-5499955008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -2903,6 +2896,27 @@
     "title": "Strategic Account Executive, Industrials",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499958008"
   },
+  "anthropic-5500970008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-05",
+    "title": "Frontend Chip Design Engineer",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5500970008"
+  },
+  "anthropic-5501536008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-05",
+    "title": "Offensive Hardware Security Engineer, Platform Security",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008"
+  },
+  "anthropic-5501564008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-05",
+    "title": "Red Team Engineer, Safeguards",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501564008"
+  },
   "anthropic-5501692008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -2917,12 +2931,47 @@
     "title": "Security Software Engineer, Claude Code",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008"
   },
+  "anthropic-5501804008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-05",
+    "title": "Manager, Strategic Account Executive, Industrials",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501804008"
+  },
+  "anthropic-5501827008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-05",
+    "title": "Manager, Strategic Account Executive, Semiconductors & High Tech",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501827008"
+  },
+  "anthropic-5501828008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-05",
+    "title": "Manager, Strategic Account Executive, Manufacturing",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501828008"
+  },
+  "anthropic-5501829008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-05",
+    "title": "Manager, Strategic Account Executive, Energy & Resources",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501829008"
+  },
   "anthropic-5501861008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
     "first_seen": "2026-12-04",
     "title": "Director, Tax Policy and Special Projects",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501861008"
+  },
+  "anthropic-5502425008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-05",
+    "title": "Product Marketing Manager, Integrations and Partners for Claude Apps",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008"
   },
   "openai-00207abc-49b7-465c-a219-f7c1140f8047": {
     "apply_status": "need_to_apply",
@@ -3056,6 +3105,13 @@
     "first_seen": "2026-08-26",
     "title": "Full Stack Software Engineer - Codex for Finance",
     "url": "https://jobs.ashbyhq.com/openai/099dd6af-b017-4a60-85d5-4c79da3a9ead"
+  },
+  "openai-0a1722e3-493a-459d-841f-523ae46ef33e": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-05",
+    "title": "Account Director, Enterprise",
+    "url": "https://jobs.ashbyhq.com/openai/0a1722e3-493a-459d-841f-523ae46ef33e"
   },
   "openai-0a24703f-6108-4422-807e-78831dd98ed1": {
     "apply_status": "need_to_apply",
@@ -4527,13 +4583,6 @@
     "title": "Android Engineer, Applied Foundations ",
     "url": "https://jobs.ashbyhq.com/openai/6202038a-323b-43ce-ae10-534acba4145c"
   },
-  "openai-62032f94-87e8-45b8-968c-db9b8893e907": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-11-21",
-    "title": "Integrated Marketing Manager",
-    "url": "https://jobs.ashbyhq.com/openai/62032f94-87e8-45b8-968c-db9b8893e907"
-  },
   "openai-6224a72e-16cc-49c2-8b8c-b87b001e6c61": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -5128,13 +5177,6 @@
     "first_seen": "2026-08-26",
     "title": "Product Manufacturing Engineer - PCBA",
     "url": "https://jobs.ashbyhq.com/openai/8a86b02b-6063-4124-863f-7e41e9849e22"
-  },
-  "openai-8a98771d-c657-42cc-9542-6acae8fa9839": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-11-12",
-    "title": "AI Deployment Manager (Japanese-Speaking)",
-    "url": "https://jobs.ashbyhq.com/openai/8a98771d-c657-42cc-9542-6acae8fa9839"
   },
   "openai-8ac9a248-4069-45cc-a00e-82f22f1e7ed2": {
     "apply_status": "need_to_apply",
@@ -6052,6 +6094,13 @@
     "title": "Applied AI Engineer, Plugins",
     "url": "https://jobs.ashbyhq.com/openai/ca9e0aeb-6df1-4b73-8ec0-2e9e124712f1"
   },
+  "openai-cac51f7d-d5d8-482b-96c0-beb3aabf5ff5": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-05",
+    "title": "Engineering Manager, AI for Law",
+    "url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5"
+  },
   "openai-cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -6079,6 +6128,13 @@
     "first_seen": "2026-08-26",
     "title": "Research Engineer, Privacy",
     "url": "https://jobs.ashbyhq.com/openai/cc434f5b-dc0b-42fd-97ec-e0171545c6e9"
+  },
+  "openai-cc51d660-e03a-498f-bd45-44525ba3dffa": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-05",
+    "title": "Software Engineer, Safety Data Flywheel",
+    "url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa"
   },
   "openai-ccd3c68b-5860-40b5-9aff-e99da9aa669c": {
     "apply_status": "need_to_apply",
@@ -6170,6 +6226,13 @@
     "first_seen": "2026-08-27",
     "title": "Hardware Engineer, Test",
     "url": "https://jobs.ashbyhq.com/openai/d33eec12-e0c3-48a0-bb54-35d1e7aa9ee1"
+  },
+  "openai-d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-05",
+    "title": "Data Scientist, Experimentation Partnerships",
+    "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b"
   },
   "openai-d4084bb6-f9fa-46df-87ef-da6caed88455": {
     "apply_status": "need_to_apply",
@@ -6380,13 +6443,6 @@
     "first_seen": "2026-08-26",
     "title": "Technical Systems Program Manager, User Operations",
     "url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429"
-  },
-  "openai-e25b1543-679a-4577-ad37-6205c529d759": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-11-12",
-    "title": "AI Deployment Manager (Korean Speaking)",
-    "url": "https://jobs.ashbyhq.com/openai/e25b1543-679a-4577-ad37-6205c529d759"
   },
   "openai-e3f811af-474c-45dd-8563-ba9877e78046": {
     "apply_status": "need_to_apply",
