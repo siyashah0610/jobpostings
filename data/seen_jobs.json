@@ -2101,13 +2101,6 @@
     "title": "Contracts Manager, GTM",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467233008"
   },
-  "anthropic-5467561008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-11-03",
-    "title": "Marketing Lead, Claude Frontier Academy",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467561008"
-  },
   "anthropic-5467690008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -3137,13 +3130,6 @@
     "title": "Forward Deployed Software Engineer - SF",
     "url": "https://jobs.ashbyhq.com/openai/00207abc-49b7-465c-a219-f7c1140f8047"
   },
-  "openai-00fdad34-20a7-4e8c-9471-afba29ebcbc4": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-12-03",
-    "title": "Product Manager, Ads Format",
-    "url": "https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4"
-  },
   "openai-01091aed-427d-4e10-8cdb-fb500cf55bb9": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -3227,13 +3213,6 @@
     "first_seen": "2026-08-26",
     "title": "Software Engineer, Privacy Engineering",
     "url": "https://jobs.ashbyhq.com/openai/07153f7c-7e8b-4283-a879-cb07a224e083"
-  },
-  "openai-079ba35a-b4fa-42a3-92bb-dc31de99d9e3": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-08-26",
-    "title": "Growth - Digital Marketing (Business)",
-    "url": "https://jobs.ashbyhq.com/openai/079ba35a-b4fa-42a3-92bb-dc31de99d9e3"
   },
   "openai-08e8d03a-df94-46af-8664-cd9aab1af445": {
     "apply_status": "need_to_apply",
@@ -4390,6 +4369,13 @@
     "title": "Sales Manager, Global Ads Solutions - Technology",
     "url": "https://jobs.ashbyhq.com/openai/503e4d0c-b4cb-44f2-83b1-02ff7af0870a"
   },
+  "openai-508164ae-7c60-4aec-bcc8-fca4db95c840": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-17",
+    "title": "Manufacturing & Quality Engineer, PCBA",
+    "url": "https://jobs.ashbyhq.com/openai/508164ae-7c60-4aec-bcc8-fca4db95c840"
+  },
   "openai-513e213c-2cb1-40d2-950d-3919ff5a68b5": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -4866,6 +4852,13 @@
     "title": "RTL Design Engineer \u2013 Interconnect & Network Datapath",
     "url": "https://jobs.ashbyhq.com/openai/6cf91ff5-a811-435c-bf93-f3d958896599"
   },
+  "openai-6d8203cd-f7eb-41cb-bd40-b91148e29d56": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-17",
+    "title": "Investigations Manager, Misalignment",
+    "url": "https://jobs.ashbyhq.com/openai/6d8203cd-f7eb-41cb-bd40-b91148e29d56"
+  },
   "openai-6e09394f-9915-43e2-a67a-bc4060aa0178": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -4893,13 +4886,6 @@
     "first_seen": "2026-12-15",
     "title": "Data Engineer, People Innovation Labs",
     "url": "https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62"
-  },
-  "openai-6fd50ace-941b-4559-992f-e53f9b76c9a0": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-09-25",
-    "title": "Security Program Manager",
-    "url": "https://jobs.ashbyhq.com/openai/6fd50ace-941b-4559-992f-e53f9b76c9a0"
   },
   "openai-708121e8-51ac-4a24-a2ff-bd9889ba5486": {
     "apply_status": "need_to_apply",
@@ -5012,6 +4998,13 @@
     "first_seen": "2026-09-30",
     "title": "Applied Risk Standards Architect",
     "url": "https://jobs.ashbyhq.com/openai/74b9aa04-0b9d-459a-9e2d-0e43fae67a79"
+  },
+  "openai-760746bd-8d4c-4972-9b59-4beefae05c8c": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-17",
+    "title": "Product Design Lead",
+    "url": "https://jobs.ashbyhq.com/openai/760746bd-8d4c-4972-9b59-4beefae05c8c"
   },
   "openai-7613aca3-9dd8-41cd-b114-06ef4de967a9": {
     "apply_status": "need_to_apply",
@@ -5146,13 +5139,6 @@
     "title": "Forward Deployed Engineer (FDE) - Seattle",
     "url": "https://jobs.ashbyhq.com/openai/7f4c5eef-37f9-4454-a1fb-ef1e66b075d9"
   },
-  "openai-7f925a0c-c808-40ab-8daf-bbd5ea2aae2b": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-12-02",
-    "title": "Product Manager, Healthcare",
-    "url": "https://jobs.ashbyhq.com/openai/7f925a0c-c808-40ab-8daf-bbd5ea2aae2b"
-  },
   "openai-7facc4fa-70f0-4f2b-8b0c-8bb79c3296c1": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -5222,6 +5208,13 @@
     "first_seen": "2026-10-08",
     "title": "Accounting Manager",
     "url": "https://jobs.ashbyhq.com/openai/848c5e55-422c-4797-add4-22e0e6511a47"
+  },
+  "openai-86d99884-5e88-4a65-ae17-8ec10971b8a0": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-17",
+    "title": "Partner Sales and Development Manager",
+    "url": "https://jobs.ashbyhq.com/openai/86d99884-5e88-4a65-ae17-8ec10971b8a0"
   },
   "openai-87e5f8c3-3337-480a-9db2-e4cef5db909b": {
     "apply_status": "need_to_apply",
@@ -6167,13 +6160,6 @@
     "title": "Head of Applied AI Architects \u2013 Commercial Sales (Midmarket, SMB)",
     "url": "https://jobs.ashbyhq.com/openai/c58aecd7-b306-4c06-9648-8090d0a93217"
   },
-  "openai-c717b98e-5394-4ad1-ae3f-e036717ad9b5": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-10-15",
-    "title": "B2B Ecosystem Lead, Business Development",
-    "url": "https://jobs.ashbyhq.com/openai/c717b98e-5394-4ad1-ae3f-e036717ad9b5"
-  },
   "openai-c7ac8c42-5718-492b-9e6e-bb6a05ee917a": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -6509,13 +6495,6 @@
     "first_seen": "2026-08-26",
     "title": "Technical Program Manager, Cloud AI Partnerships",
     "url": "https://jobs.ashbyhq.com/openai/db993e24-ce4f-4f55-9187-403726bcb957"
-  },
-  "openai-dba4155b-700d-43da-b838-57e7d551f8c0": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-12-08",
-    "title": "GTM Strategy & Operations \u2013 Specialist Ops Manager",
-    "url": "https://jobs.ashbyhq.com/openai/dba4155b-700d-43da-b838-57e7d551f8c0"
   },
   "openai-dbe79b89-e593-44b3-8aec-c667f7134445": {
     "apply_status": "need_to_apply",
