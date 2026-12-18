@@ -1056,13 +1056,6 @@
     "title": "Manager Applied AI Architecture, Healthcare & Life Sciences",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390890008"
   },
-  "anthropic-5390952008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-08-26",
-    "title": "GTM Strategy & Operations, Frontier",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390952008"
-  },
   "anthropic-5390960008": {
     "company": "Anthropic",
     "first_seen": "2026-08-26",
@@ -1478,13 +1471,6 @@
     "title": "Product Marketing Manager, Platform",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424078008"
   },
-  "anthropic-5424111008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-09-15",
-    "title": "Recruiting Analytics Data Engineer ",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424111008"
-  },
   "anthropic-5424404008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -1751,6 +1737,13 @@
     "title": "Applied AI Architect, Security Specialist ",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445806008"
   },
+  "anthropic-5446014008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-18",
+    "title": "Associate Applied AI, Rotational Program",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008"
+  },
   "anthropic-5446029008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -1932,6 +1925,13 @@
     "first_seen": "2026-10-19",
     "title": "Staff+ Software Engineer, Memory & Search",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456453008"
+  },
+  "anthropic-5456619008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-18",
+    "title": "Partnership Revenue Accounting & Reporting, Revenue Accounting",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456619008"
   },
   "anthropic-5456812008": {
     "apply_status": "need_to_apply",
@@ -2170,6 +2170,13 @@
     "first_seen": "2026-11-04",
     "title": "Applied AI Architect, Beneficial Deployments (Global & Public Health)",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471361008"
+  },
+  "anthropic-5471539008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-18",
+    "title": "Accounting Analytics & BI Engineer",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471539008"
   },
   "anthropic-5472201008": {
     "apply_status": "need_to_apply",
@@ -2437,6 +2444,13 @@
     "title": "Head of Campaign Operations",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491578008"
   },
+  "anthropic-5491596008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-18",
+    "title": "Incentive Operations Manager",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491596008"
+  },
   "anthropic-5492007008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -2527,13 +2541,6 @@
     "first_seen": "2026-12-02",
     "title": "Product Manager, GTM Agents",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008"
-  },
-  "anthropic-5497737008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-12-03",
-    "title": "Workforce Transformation Program Manager",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497737008"
   },
   "anthropic-5497773008": {
     "apply_status": "need_to_apply",
@@ -2878,13 +2885,6 @@
     "title": "Staff+ Software Engineer, Multi-Agent Systems",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008"
   },
-  "anthropic-5505693008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-12-10",
-    "title": "Finance & Strategy, GTM AMER Sales",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505693008"
-  },
   "anthropic-5505736008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -3122,6 +3122,34 @@
     "first_seen": "2026-12-16",
     "title": "Corporate Finance & Strategy, Equity FP&A",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512232008"
+  },
+  "anthropic-5513121008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-18",
+    "title": "OT Security Engineer, Physical Security and Building Systems",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008"
+  },
+  "anthropic-5513317008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-18",
+    "title": "Program Manager, Security GRC",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008"
+  },
+  "anthropic-5513899008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-18",
+    "title": "Chip Packaging Engineer",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513899008"
+  },
+  "anthropic-5513924008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-18",
+    "title": "Security Engineer - Threat Intel",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513924008"
   },
   "openai-00207abc-49b7-465c-a219-f7c1140f8047": {
     "apply_status": "need_to_apply",
@@ -3374,13 +3402,6 @@
     "first_seen": "2026-09-04",
     "title": "Software Engineer, Native Learning Experiences",
     "url": "https://jobs.ashbyhq.com/openai/1098311d-3a07-40ad-8107-6245a492a0b3"
-  },
-  "openai-10c7fcdc-1f07-41e3-8e37-4d930898a648": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-11-14",
-    "title": "Growth Product Marketing Manager",
-    "url": "https://jobs.ashbyhq.com/openai/10c7fcdc-1f07-41e3-8e37-4d930898a648"
   },
   "openai-11c51b12-3ba0-4a7a-a0d2-ed0661324dc3": {
     "apply_status": "need_to_apply",
@@ -3655,13 +3676,6 @@
     "title": "Software Engineer, Build Systems / CI",
     "url": "https://jobs.ashbyhq.com/openai/202eb061-23d7-4a58-80c8-bc3b41e56d39"
   },
-  "openai-206bd77f-fdc1-438e-bb04-f226fa060637": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-11-10",
-    "title": "Partner Director, NTT Data Global",
-    "url": "https://jobs.ashbyhq.com/openai/206bd77f-fdc1-438e-bb04-f226fa060637"
-  },
   "openai-20df76c8-aa7e-40d1-8602-28605ed5431b": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -3767,13 +3781,6 @@
     "title": "Device Safety & Risk Operations Specialist, User Safety & Risk Operations",
     "url": "https://jobs.ashbyhq.com/openai/24f3c017-d844-4df1-bc52-71f95b6e731d"
   },
-  "openai-26500fa3-39c0-4e25-b557-b58415caeb6e": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-11-13",
-    "title": "Integrated Marketing Manager - Consumer & Brand, LATAM",
-    "url": "https://jobs.ashbyhq.com/openai/26500fa3-39c0-4e25-b557-b58415caeb6e"
-  },
   "openai-26cfb873-f30a-4a13-b7b6-52833ea48ec9": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -3836,6 +3843,13 @@
     "first_seen": "2026-09-25",
     "title": "Dedicated Support Engineer - Toronto",
     "url": "https://jobs.ashbyhq.com/openai/295464f1-7d48-468f-afe2-87f9075b7a20"
+  },
+  "openai-2b03dcd0-e75e-4212-ab2e-f00e024049af": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Strategic Sourcing Manager \u2013 ASICs",
+    "url": "https://jobs.ashbyhq.com/openai/2b03dcd0-e75e-4212-ab2e-f00e024049af"
   },
   "openai-2b5e8e15-7952-4170-a927-2ad68e318ed6": {
     "apply_status": "need_to_apply",
@@ -3949,19 +3963,19 @@
     "title": "Client Platform Engineer",
     "url": "https://jobs.ashbyhq.com/openai/329fe50f-7701-4f07-982d-a4e10cbec236"
   },
-  "openai-333ebd68-cc1d-4706-8d0a-07f3e50d7bfd": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-08-27",
-    "title": "Partner Marketing Manager, Technology Partners & ISVs",
-    "url": "https://jobs.ashbyhq.com/openai/333ebd68-cc1d-4706-8d0a-07f3e50d7bfd"
-  },
   "openai-33acf0e2-5c11-46d7-9dc9-417f5537139b": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
     "first_seen": "2026-10-29",
     "title": "Software Engineer, IP Infrastructure",
     "url": "https://jobs.ashbyhq.com/openai/33acf0e2-5c11-46d7-9dc9-417f5537139b"
+  },
+  "openai-3403e819-6b6b-4127-abf2-027d28dcee23": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Software Engineer, Distributed Systems Reliability",
+    "url": "https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23"
   },
   "openai-340c0c22-8d8f-4232-b17e-f642b64c25c3": {
     "apply_status": "need_to_apply",
@@ -4019,6 +4033,13 @@
     "title": "Talent Operations Automation Lead",
     "url": "https://jobs.ashbyhq.com/openai/366523fa-d193-468d-8126-71c207694559"
   },
+  "openai-36a746ab-66a6-4f3e-b164-3ca8fa9e0658": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Senior Counsel, AI Product",
+    "url": "https://jobs.ashbyhq.com/openai/36a746ab-66a6-4f3e-b164-3ca8fa9e0658"
+  },
   "openai-37ee9010-079f-4932-9fc9-45cd9372b6dd": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -4060,13 +4081,6 @@
     "first_seen": "2026-08-26",
     "title": "ChatGPT Performance Engineer",
     "url": "https://jobs.ashbyhq.com/openai/38ddaa2c-a490-427a-8457-0e92bf00138c"
-  },
-  "openai-393b88d7-1fbc-466a-9108-a7c1bafeb8d8": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-09-01",
-    "title": "Systems Test Engineer, End-to-End Validation | Consumer Devices",
-    "url": "https://jobs.ashbyhq.com/openai/393b88d7-1fbc-466a-9108-a7c1bafeb8d8"
   },
   "openai-39e06ef9-5e62-425d-81e2-e8690188011f": {
     "apply_status": "need_to_apply",
@@ -4285,13 +4299,6 @@
     "title": "Research Engineer/Research Scientist-Post Training",
     "url": "https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3"
   },
-  "openai-4b5199c5-2f07-47bd-aed9-0962c10bf379": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-12-03",
-    "title": "Growth - Lifecycle Marketing Manager",
-    "url": "https://jobs.ashbyhq.com/openai/4b5199c5-2f07-47bd-aed9-0962c10bf379"
-  },
   "openai-4bcc25ef-cf03-47db-896c-0fd9122afab1": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -4375,20 +4382,6 @@
     "first_seen": "2026-12-17",
     "title": "Manufacturing & Quality Engineer, PCBA",
     "url": "https://jobs.ashbyhq.com/openai/508164ae-7c60-4aec-bcc8-fca4db95c840"
-  },
-  "openai-513e213c-2cb1-40d2-950d-3919ff5a68b5": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-11-18",
-    "title": "GTM Strategy & Operations, Strategic Programs",
-    "url": "https://jobs.ashbyhq.com/openai/513e213c-2cb1-40d2-950d-3919ff5a68b5"
-  },
-  "openai-51c0c25d-fa2b-409c-aca4-5589317d8b15": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-12-03",
-    "title": "Sales Compensation Operations Analyst",
-    "url": "https://jobs.ashbyhq.com/openai/51c0c25d-fa2b-409c-aca4-5589317d8b15"
   },
   "openai-5280c9d2-8090-47d1-a881-1fec37c90e64": {
     "apply_status": "need_to_apply",
@@ -4579,6 +4572,13 @@
     "title": "Manager, Forward Deployed Engineering- NYC",
     "url": "https://jobs.ashbyhq.com/openai/5bbc43df-558a-4e4b-a0cf-83f185c664d7"
   },
+  "openai-5bc13791-4083-4ad9-98a3-db868876ddec": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Technical Program Manager, AI for Chip Design",
+    "url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec"
+  },
   "openai-5c3a17db-62f1-4145-93b0-2f207d4d4af8": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -4691,6 +4691,13 @@
     "title": "Business Development Lead, Compute Strategy & Partnerships",
     "url": "https://jobs.ashbyhq.com/openai/607078a7-0b16-4615-8d5b-55c89853d3ff"
   },
+  "openai-60b4b0f0-c5f1-48af-ad9b-716f2b5ce040": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Construction Manager, Compute",
+    "url": "https://jobs.ashbyhq.com/openai/60b4b0f0-c5f1-48af-ad9b-716f2b5ce040"
+  },
   "openai-60f8bcbc-3ca5-42f4-a73b-e864a6340a16": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -4782,13 +4789,6 @@
     "title": "Research Engineer / Research Scientist, Health",
     "url": "https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948"
   },
-  "openai-67c67c36-e710-4f21-bd9c-759eb72cfabf": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-10-29",
-    "title": "Product Content Creator",
-    "url": "https://jobs.ashbyhq.com/openai/67c67c36-e710-4f21-bd9c-759eb72cfabf"
-  },
   "openai-680833a1-01e4-4689-917c-71a4f00ff86c": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -4837,13 +4837,6 @@
     "first_seen": "2026-11-16",
     "title": "Deal Operations, AMER",
     "url": "https://jobs.ashbyhq.com/openai/6bddd87a-0aed-415e-86f0-eccb7dbd32f7"
-  },
-  "openai-6c21e5e0-a41c-4936-a278-dd7d2c88f25c": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-08-28",
-    "title": "Marketing Scientist",
-    "url": "https://jobs.ashbyhq.com/openai/6c21e5e0-a41c-4936-a278-dd7d2c88f25c"
   },
   "openai-6cf91ff5-a811-435c-bf93-f3d958896599": {
     "apply_status": "need_to_apply",
@@ -5118,13 +5111,6 @@
     "title": "PCB Layout Engineer, Robotics",
     "url": "https://jobs.ashbyhq.com/openai/7bee6731-7619-4fb4-a2f4-7f0003a0fd9e"
   },
-  "openai-7caed1e8-c6f6-4569-9d45-2d7a7a56a025": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-09-25",
-    "title": "Software Engineer, Search Infrastructure",
-    "url": "https://jobs.ashbyhq.com/openai/7caed1e8-c6f6-4569-9d45-2d7a7a56a025"
-  },
   "openai-7e198d81-34e0-48b6-b64e-a501a75f9d53": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -5166,6 +5152,13 @@
     "first_seen": "2026-08-26",
     "title": "Engineering Manager, Cooperative Systems",
     "url": "https://jobs.ashbyhq.com/openai/817c523c-59b2-4206-ae52-7dd6d36090b4"
+  },
+  "openai-81e7ff6f-d113-4ae1-b0e1-da18f724d904": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC",
+    "url": "https://jobs.ashbyhq.com/openai/81e7ff6f-d113-4ae1-b0e1-da18f724d904"
   },
   "openai-823a05bf-33fb-4d94-9dd8-571723d27b1a": {
     "apply_status": "need_to_apply",
@@ -5503,6 +5496,20 @@
     "title": "GTM Operations & Agentic Workflows",
     "url": "https://jobs.ashbyhq.com/openai/970e547c-5eda-4ab3-8a4d-c080a18eb4ac"
   },
+  "openai-97295baa-ca7e-4650-bffb-cf18bd74b9a8": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Strategic Sourcing Manager \u2013 EDA, Third-Party IP, and Emulation",
+    "url": "https://jobs.ashbyhq.com/openai/97295baa-ca7e-4650-bffb-cf18bd74b9a8"
+  },
+  "openai-9745f423-9048-48c0-8c57-639611b04abc": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Account Director, LATAM",
+    "url": "https://jobs.ashbyhq.com/openai/9745f423-9048-48c0-8c57-639611b04abc"
+  },
   "openai-9747412d-a23d-48ba-bddd-ad1247c360f5": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -5523,13 +5530,6 @@
     "first_seen": "2026-12-16",
     "title": "Capture Manager ",
     "url": "https://jobs.ashbyhq.com/openai/97b4f21e-6d86-49ee-bf98-0a40db0258ba"
-  },
-  "openai-989d85db-2f7e-4833-8934-9e64b652675f": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-09-14",
-    "title": "SMB Innovation Sales & Strategy Lead",
-    "url": "https://jobs.ashbyhq.com/openai/989d85db-2f7e-4833-8934-9e64b652675f"
   },
   "openai-98a36c10-3497-4955-9cc0-a6f211e4dc1b": {
     "apply_status": "need_to_apply",
@@ -5594,6 +5594,13 @@
     "title": "Partner Applied AI Engineer, Google Cloud ",
     "url": "https://jobs.ashbyhq.com/openai/9a57d693-24ad-4457-a408-50617551ea5e"
   },
+  "openai-9a625bed-2432-43c2-a31e-05e862633819": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "AI Support Engineer, Ads - San Francisco",
+    "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819"
+  },
   "openai-9b2c68f2-5ce8-44f9-a30c-d8016ac66d86": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -5643,13 +5650,6 @@
     "title": "Founding Engineer, Verticals",
     "url": "https://jobs.ashbyhq.com/openai/9e1a3c73-62bc-41b6-a485-7779dc8cc176"
   },
-  "openai-9e39d2ba-2076-4f44-9e07-c8520e9d5cdb": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-09-01",
-    "title": "Integrated Marketing Lead, Brand & Policy",
-    "url": "https://jobs.ashbyhq.com/openai/9e39d2ba-2076-4f44-9e07-c8520e9d5cdb"
-  },
   "openai-9eb3a6a6-adff-4e82-83b6-97df514ba9bd": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -5670,13 +5670,6 @@
     "first_seen": "2026-08-26",
     "title": "Network Engineer",
     "url": "https://jobs.ashbyhq.com/openai/9f78c41f-8d39-46c9-b9c3-c3b075905b24"
-  },
-  "openai-9fac9e21-ee83-487a-a537-297a0666a85d": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-09-14",
-    "title": "Growth Marketing Manager - Web & Organic, SMB Ads",
-    "url": "https://jobs.ashbyhq.com/openai/9fac9e21-ee83-487a-a537-297a0666a85d"
   },
   "openai-9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479": {
     "apply_status": "need_to_apply",
@@ -5734,12 +5727,12 @@
     "title": "GTM Strategy & Operations, Technical Success (AAA)",
     "url": "https://jobs.ashbyhq.com/openai/a2321d29-953b-4246-bdf3-f1e4168aa338"
   },
-  "openai-a23bd45a-e192-460d-bd34-a0f6c4bc6865": {
+  "openai-a433a2d5-dda5-434f-aae2-4675a90a0d3f": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
-    "first_seen": "2026-08-26",
-    "title": "Backend Software Engineer - Codex for Finance",
-    "url": "https://jobs.ashbyhq.com/openai/a23bd45a-e192-460d-bd34-a0f6c4bc6865"
+    "first_seen": "2026-12-18",
+    "title": "Technical Program Manager, AI Infrastructure & Software Optimization",
+    "url": "https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f"
   },
   "openai-a46ffc60-39c6-4b1e-bd0f-9c33a8b06703": {
     "apply_status": "need_to_apply",
@@ -5831,13 +5824,6 @@
     "title": "Software Engineer, Agent Identity",
     "url": "https://jobs.ashbyhq.com/openai/a9a5a979-06a5-49af-95f3-7c537e3105c0"
   },
-  "openai-aa22d0b6-38e9-4853-aff6-bc891ccc9747": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-11-24",
-    "title": "Cyber Partner Applied AI Architect",
-    "url": "https://jobs.ashbyhq.com/openai/aa22d0b6-38e9-4853-aff6-bc891ccc9747"
-  },
   "openai-ab463045-cd9b-4100-a037-f1135ace1464": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -5928,13 +5914,6 @@
     "first_seen": "2026-12-04",
     "title": "Lead, Cash Planning & Strategic Operations",
     "url": "https://jobs.ashbyhq.com/openai/b65bed61-32f9-470a-a857-51efc4c2cf40"
-  },
-  "openai-b65e5399-5bbc-4d1f-9148-9c122428dd94": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-11-10",
-    "title": "Research Product Marketing Manager",
-    "url": "https://jobs.ashbyhq.com/openai/b65e5399-5bbc-4d1f-9148-9c122428dd94"
   },
   "openai-b6736e0a-db0b-428f-ad14-448353a92243": {
     "apply_status": "need_to_apply",
@@ -6034,6 +6013,13 @@
     "title": "Regulatory Operations Analyst, User Safety & Risk Operations",
     "url": "https://jobs.ashbyhq.com/openai/bc059a72-8ff3-4a80-a499-5b82ccca1f05"
   },
+  "openai-bc226545-baad-4178-9896-8a5c2f4c30aa": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco",
+    "url": "https://jobs.ashbyhq.com/openai/bc226545-baad-4178-9896-8a5c2f4c30aa"
+  },
   "openai-bc85c1a9-0f75-4c3a-807b-6d2bb26c8445": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -6061,6 +6047,13 @@
     "first_seen": "2026-11-16",
     "title": "Applied AI Architect",
     "url": "https://jobs.ashbyhq.com/openai/be87a51f-067f-499c-a4df-97c145946ae6"
+  },
+  "openai-bf959f6d-6542-45ca-9aee-44d51832b37a": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Principal Software Engineer, ChatSRE",
+    "url": "https://jobs.ashbyhq.com/openai/bf959f6d-6542-45ca-9aee-44d51832b37a"
   },
   "openai-c033c8a7-88bb-44d1-b299-2fd420be5f57": {
     "apply_status": "need_to_apply",
@@ -6251,13 +6244,6 @@
     "title": "Engineering Manager, AI for Law",
     "url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5"
   },
-  "openai-cbda9e12-7087-4829-aa4a-41c8550e9564": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-12-12",
-    "title": "Product Manager | ChatGPT Mobile & Ecosystem",
-    "url": "https://jobs.ashbyhq.com/openai/cbda9e12-7087-4829-aa4a-41c8550e9564"
-  },
   "openai-cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -6390,6 +6376,13 @@
     "first_seen": "2026-12-05",
     "title": "Data Scientist, Experimentation Partnerships",
     "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b"
+  },
+  "openai-d40e865d-d400-4ff6-a0d1-4b621689723a": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Analog Design Engineer, AI for Chip Design",
+    "url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a"
   },
   "openai-d4780eac-03ad-4dae-861f-99af22b4287e": {
     "apply_status": "need_to_apply",
@@ -6657,12 +6650,26 @@
     "title": "Android Engineer, Plugin Developer Platform",
     "url": "https://jobs.ashbyhq.com/openai/e6e5e4b6-a1d9-4a4e-beef-8d3befef08c0"
   },
+  "openai-e7562d50-063b-498e-a834-a8ff067e3b3e": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Workday Integrations Engineer",
+    "url": "https://jobs.ashbyhq.com/openai/e7562d50-063b-498e-a834-a8ff067e3b3e"
+  },
   "openai-e808f3eb-f1bc-42ed-bf0c-12e339cabc92": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
     "first_seen": "2026-10-14",
     "title": "Partner Applied AI Engineer - LATAM",
     "url": "https://jobs.ashbyhq.com/openai/e808f3eb-f1bc-42ed-bf0c-12e339cabc92"
+  },
+  "openai-e86c5c00-30b7-4f96-a757-bf85629902b9": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Forward Deployment Strategy & Operations",
+    "url": "https://jobs.ashbyhq.com/openai/e86c5c00-30b7-4f96-a757-bf85629902b9"
   },
   "openai-e8cb6c67-0b73-4be8-a35c-775c99c1c638": {
     "apply_status": "need_to_apply",
@@ -6691,6 +6698,13 @@
     "first_seen": "2026-10-22",
     "title": "Software Engineer, Privacy Engineering (Lawful Access) ",
     "url": "https://jobs.ashbyhq.com/openai/e99105f1-0a15-4f25-9538-60312568f835"
+  },
+  "openai-e9a498f6-957c-4a46-921f-da7353baeef1": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Principal Applied AI Engineer, ChatSRE",
+    "url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1"
   },
   "openai-e9bea775-7eb6-438a-ab96-27d5f941e69d": {
     "apply_status": "need_to_apply",
@@ -6789,6 +6803,13 @@
     "first_seen": "2026-11-11",
     "title": "Partner Applied AI Engineer, Oracle and Cloud ISV",
     "url": "https://jobs.ashbyhq.com/openai/edfaa3d2-3434-4e51-af74-3945d63ad871"
+  },
+  "openai-ee38846e-d933-4711-a406-892c3872833e": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-18",
+    "title": "Principal Full Stack Software Engineer, ChatSRE",
+    "url": "https://jobs.ashbyhq.com/openai/ee38846e-d933-4711-a406-892c3872833e"
   },
   "openai-ee6b7ece-ffcb-4546-8b4c-ef755ec21c14": {
     "apply_status": "need_to_apply",
