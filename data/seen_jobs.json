@@ -691,13 +691,6 @@
     "title": "Research Engineer, Life Sciences",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5265365008"
   },
-  "anthropic-5274117008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-08-26",
-    "title": "Legal Program Manager, Compute & Infrastructure",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5274117008"
-  },
   "anthropic-5275765008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -883,13 +876,6 @@
     "first_seen": "2026-08-26",
     "title": "Staff Software Engineer, Growth ",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5363469008"
-  },
-  "anthropic-5364804008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-08-26",
-    "title": "Machine Learning Infrastructure Engineer, Safeguards Research",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5364804008"
   },
   "anthropic-5367436008": {
     "company": "Anthropic",
@@ -1808,13 +1794,6 @@
     "title": "Staff+ Software Engineer, Platform Acceleration ",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5451889008"
   },
-  "anthropic-5451912008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-10-29",
-    "title": "Senior Manager, Order-to-Cash Assurance",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5451912008"
-  },
   "anthropic-5452691008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -1870,13 +1849,6 @@
     "first_seen": "2026-10-19",
     "title": "Community Engagement Manager, Data Centers (Indiana & Kentucky)",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454535008"
-  },
-  "anthropic-5454673008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-10-16",
-    "title": "Applied AI Engineer, Startups (Physical AI)",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008"
   },
   "anthropic-5454882008": {
     "apply_status": "need_to_apply",
@@ -2164,6 +2136,13 @@
     "first_seen": "2026-11-04",
     "title": "Applied AI Architect, Beneficial Deployments (Global & Public Health)",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471361008"
+  },
+  "anthropic-5472099008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-22",
+    "title": "Applied AI Architect, Financial Institutions (FSI)",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472099008"
   },
   "anthropic-5472201008": {
     "apply_status": "need_to_apply",
@@ -2977,6 +2956,13 @@
     "title": "Program Manager, Corporate Accounting",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508322008"
   },
+  "anthropic-5508454008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-22",
+    "title": "Worker Operations Manager, Human Data",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508454008"
+  },
   "anthropic-5508491008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -3110,6 +3096,13 @@
     "title": "Program Manager, Security GRC",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008"
   },
+  "anthropic-5513336008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-22",
+    "title": "Product Operations Manager, Safeguards",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513336008"
+  },
   "anthropic-5513899008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -3152,12 +3145,26 @@
     "title": "Sanctions Operations Analyst",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515221008"
   },
+  "anthropic-5515268008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-22",
+    "title": "Staff+ Security Engineer, Strategic Initiatives",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008"
+  },
   "anthropic-5515271008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
     "first_seen": "2026-12-19",
     "title": "Staff+ Security Engineer, Public Sector",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515271008"
+  },
+  "anthropic-5515416008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-22",
+    "title": "Product Support Specialist",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515416008"
   },
   "anthropic-5515594008": {
     "apply_status": "need_to_apply",
@@ -3179,6 +3186,20 @@
     "first_seen": "2026-12-20",
     "title": "Finance Systems Integration Engineer",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008"
+  },
+  "anthropic-5516268008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-22",
+    "title": "IT General Controls Lead, Finance Technology",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5516268008"
+  },
+  "anthropic-5517700008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-22",
+    "title": "Community Platform & Analytics Architect",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517700008"
   },
   "openai-00207abc-49b7-465c-a219-f7c1140f8047": {
     "apply_status": "need_to_apply",
@@ -3250,19 +3271,19 @@
     "title": "Supply Chain Operations Program Manager, AI Infrastructure",
     "url": "https://jobs.ashbyhq.com/openai/063d1957-23f0-4976-b8bd-93a0d4a31cfb"
   },
-  "openai-068c4492-1e07-4d51-9ab0-ec2727b7fc51": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-10-21",
-    "title": "Customer Service Systems Engineer, Government",
-    "url": "https://jobs.ashbyhq.com/openai/068c4492-1e07-4d51-9ab0-ec2727b7fc51"
-  },
   "openai-07153f7c-7e8b-4283-a879-cb07a224e083": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
     "first_seen": "2026-08-26",
     "title": "Software Engineer, Privacy Engineering",
     "url": "https://jobs.ashbyhq.com/openai/07153f7c-7e8b-4283-a879-cb07a224e083"
+  },
+  "openai-071802bc-4af9-467b-8c64-b111db58eb12": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-22",
+    "title": "GTM Strategy & Operations, Commercial",
+    "url": "https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12"
   },
   "openai-08e8d03a-df94-46af-8664-cd9aab1af445": {
     "apply_status": "need_to_apply",
@@ -3579,13 +3600,6 @@
     "title": "Strategic Sourcing Lead, Engineering & Research Technology",
     "url": "https://jobs.ashbyhq.com/openai/1dcee8e6-4543-4d01-bc0e-a230bd54b263"
   },
-  "openai-1dddc3d3-00d5-4b19-a321-a8d00720f543": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-11-09",
-    "title": "Community Programs Manager, Champion Network",
-    "url": "https://jobs.ashbyhq.com/openai/1dddc3d3-00d5-4b19-a321-a8d00720f543"
-  },
   "openai-1e110226-448a-4c0b-b0e4-d0f5df579fbf": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -3809,13 +3823,6 @@
     "first_seen": "2026-10-07",
     "title": "Data Engineer, Core Experimentation",
     "url": "https://jobs.ashbyhq.com/openai/2796d32a-9f7c-4008-a2c5-50dd53b0f2fe"
-  },
-  "openai-285e9354-964d-4fb0-b186-43c13fa5f47a": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-12-12",
-    "title": "Compensation Strategy Lead, Total Rewards",
-    "url": "https://jobs.ashbyhq.com/openai/285e9354-964d-4fb0-b186-43c13fa5f47a"
   },
   "openai-2893060b-3795-4780-b538-48bb7d52254b": {
     "apply_status": "need_to_apply",
@@ -4243,6 +4250,13 @@
     "first_seen": "2026-12-03",
     "title": "Research Engineer / Research Scientist, Life Sciences",
     "url": "https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80"
+  },
+  "openai-44bea54b-dcf0-4176-85c6-29e739c711f3": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-22",
+    "title": "Research Program Manager & Partnerships, RL Capabilities",
+    "url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3"
   },
   "openai-460b4295-3803-4dda-983d-3b0fea0b0fc4": {
     "apply_status": "need_to_apply",
@@ -5266,6 +5280,13 @@
     "title": "Manager, Cyber - Applied AI Architect ",
     "url": "https://jobs.ashbyhq.com/openai/8ac9a248-4069-45cc-a00e-82f22f1e7ed2"
   },
+  "openai-8c528169-a243-4145-9611-b1455fa269ac": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-22",
+    "title": "Sales Manager, Mid-Market ",
+    "url": "https://jobs.ashbyhq.com/openai/8c528169-a243-4145-9611-b1455fa269ac"
+  },
   "openai-8c95db0d-982e-43cf-95e4-e30cb09e6c9c": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -5762,13 +5783,6 @@
     "first_seen": "2026-10-10",
     "title": "Software Engineer, API Agents",
     "url": "https://jobs.ashbyhq.com/openai/a6ab3111-7092-4da2-a7a6-71e01351bfda"
-  },
-  "openai-a7c93962-2e9c-44ec-98b0-600a9ecff0da": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-12-11",
-    "title": "Community Engagement Program Manager, Data Centers",
-    "url": "https://jobs.ashbyhq.com/openai/a7c93962-2e9c-44ec-98b0-600a9ecff0da"
   },
   "openai-a84e6109-142f-45ae-80e1-05811732cca1": {
     "apply_status": "need_to_apply",
