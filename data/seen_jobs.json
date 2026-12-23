@@ -2396,13 +2396,6 @@
     "title": "Campaign Manager",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491575008"
   },
-  "anthropic-5491578008": {
-    "apply_status": "need_to_apply",
-    "company": "Anthropic",
-    "first_seen": "2026-11-22",
-    "title": "Head of Campaign Operations",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491578008"
-  },
   "anthropic-5491596008": {
     "apply_status": "need_to_apply",
     "company": "Anthropic",
@@ -3200,6 +3193,27 @@
     "first_seen": "2026-12-22",
     "title": "Community Platform & Analytics Architect",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517700008"
+  },
+  "anthropic-5517985008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-23",
+    "title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008"
+  },
+  "anthropic-5518005008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-23",
+    "title": "Technical Incident Manager, Safeguards",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518005008"
+  },
+  "anthropic-5518785008": {
+    "apply_status": "need_to_apply",
+    "company": "Anthropic",
+    "first_seen": "2026-12-23",
+    "title": "Head of Strategy & Operations, Hiring Programs",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518785008"
   },
   "openai-00207abc-49b7-465c-a219-f7c1140f8047": {
     "apply_status": "need_to_apply",
@@ -4223,13 +4237,6 @@
     "title": "Certification Operations and Policy Program Manager",
     "url": "https://jobs.ashbyhq.com/openai/4311ea62-f628-4689-bec5-de886bb1f191"
   },
-  "openai-435a8ae6-a435-488f-9a48-c160a00a3b2d": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-12-16",
-    "title": "Child Safety Manager",
-    "url": "https://jobs.ashbyhq.com/openai/435a8ae6-a435-488f-9a48-c160a00a3b2d"
-  },
   "openai-43d75302-2eef-46b6-b991-611e705f9fb1": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -5216,13 +5223,6 @@
     "first_seen": "2026-10-03",
     "title": "Software Engineer, Enterprise Controls",
     "url": "https://jobs.ashbyhq.com/openai/88164d12-c8ed-4b62-ae26-dcb6f1cc8482"
-  },
-  "openai-88db99b3-9689-43d1-9223-215be81a0c02": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-11-17",
-    "title": "AI Deployment Manager - Builder (Spanish- and Portuguese-Speaking)",
-    "url": "https://jobs.ashbyhq.com/openai/88db99b3-9689-43d1-9223-215be81a0c02"
   },
   "openai-88e65467-7e19-4164-a1de-1d49d3f2dd52": {
     "apply_status": "need_to_apply",
@@ -6637,6 +6637,13 @@
     "title": "Workday Integrations Engineer",
     "url": "https://jobs.ashbyhq.com/openai/e7562d50-063b-498e-a834-a8ff067e3b3e"
   },
+  "openai-e790b9d0-4ce3-4d99-9070-a93a40a8cd72": {
+    "apply_status": "need_to_apply",
+    "company": "OpenAI",
+    "first_seen": "2026-12-23",
+    "title": "Senior Manager, Indirect Tax - Brazil and LATAM",
+    "url": "https://jobs.ashbyhq.com/openai/e790b9d0-4ce3-4d99-9070-a93a40a8cd72"
+  },
   "openai-e808f3eb-f1bc-42ed-bf0c-12e339cabc92": {
     "apply_status": "need_to_apply",
     "company": "OpenAI",
@@ -6762,13 +6769,6 @@
     "first_seen": "2026-10-27",
     "title": "Product Cost Management Lead - AI Infrastructure",
     "url": "https://jobs.ashbyhq.com/openai/ed9255f0-981f-49e9-8b01-9fd203141929"
-  },
-  "openai-eda0d516-94bd-4257-9679-aded0d709fba": {
-    "apply_status": "need_to_apply",
-    "company": "OpenAI",
-    "first_seen": "2026-08-26",
-    "title": "Engineering Manager, Core Experimentation",
-    "url": "https://jobs.ashbyhq.com/openai/eda0d516-94bd-4257-9679-aded0d709fba"
   },
   "openai-eda4a2d1-682f-418e-8055-222eaf7c9abd": {
     "apply_status": "need_to_apply",
